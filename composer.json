@@ -1,5 +1,5 @@
 {
-  "name": "basalam/php-sdk",
+  "name": "new-basalam/php-sdk",
   "description": "Basalam PHP SDK for interacting with Basalam API services",
   "type": "library",
   "license": "MIT",
@@ -16,10 +16,10 @@
       "email": "developers@basalam.com"
     }
   ],
-  "homepage": "https://github.com/basalam/php-sdk",
+  "homepage": "https://github.com/ialireza/basalam-sdk",
   "support": {
-    "issues": "https://github.com/basalam/php-sdk/issues",
-    "source": "https://github.com/basalam/php-sdk",
+    "issues": "https://github.com/ialireza/basalam-sdk/issues",
+    "source": "https://github.com/ialireza/basalam-sdk",
     "docs": "https://developers.basalam.com/docs/sdk/php/intro"
   },
   "autoload": {
@@ -34,7 +34,7 @@
   },
   "require": {
     "php": ">=8.0",
-    "guzzlehttp/guzzle": "^7.0",
+    "guzzlehttp/guzzle": "^7.0 || ^8.0",
     "psr/log": "^1.0 || ^2.0 || ^3.0",
     "psr/http-message": "^1.0 || ^2.0",
     "psr/http-client": "^1.0",

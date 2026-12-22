@@ -46,7 +46,7 @@ a server-to-server integration or a user-facing application, this SDK provides t
 Install the SDK using composer:
 
 ```bash
-composer require basalam/php-sdk
+composer require new-basalam/php-sdk
 ```
 
 ## Quick Start

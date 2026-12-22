@@ -29,7 +29,7 @@ server-to-server communication or developing a user-facing application, this SDK
 Install the SDK using composer:
 
 ```bash
-composer require basalam/php-sdk
+composer require new-basalam/php-sdk
 ```
 
 ## Quick Start
